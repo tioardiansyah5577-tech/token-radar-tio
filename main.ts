@@ -49,7 +49,7 @@ const radar: RadarDoc = radarDoc(doc, board, scored);
 
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, 'board.json'), `${JSON.stringify({ rows: board })}\n`);
-writeFileSync(join(outDir, 'data.js'), dataPayload(radar));
+writeFileSync(join(outDir, 'zz-data.js'), dataPayload(radar));
 
 function mirrorTree(src: string, dst: string): number {
   if (!existsSync(src)) return 0;
@@ -80,4 +80,4 @@ writeFileSync(join(outDir, 'dossier.json'), dossier);
 
 const below = board.filter((r) => !doc.watchlist.includes(r.slug)).length;
 process.stderr.write(`radar-score: ${doc.protocols.length} protocols scanned, ${doc.watchlist.length} watchlist, ${board.length} rows on the board (${below} below the floor), ${radar.live_count} live set aside\n`);
-process.stderr.write(`radar-score: wrote board.json, data.js, dashboard/ (${shots} files), screenshots/ (${pics} images), dossier.json in ${basename(outDir)}\n`);
+process.stderr.write(`radar-score: wrote board.json, zz-data.js, dashboard/ (${shots} files), screenshots/ (${pics} images), dossier.json in ${basename(outDir)}\n`);
