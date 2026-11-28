@@ -303,3 +303,4 @@ table.rail-t td.bad { color: var(--down); font-weight: 600; }
 
 .val .meter { max-width: 92px; }
 .val .num { font-family: var(--mono); font-size: 11px; }
+/* tio-v37-unique: dense square cover variant */

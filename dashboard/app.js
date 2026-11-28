@@ -717,3 +717,4 @@ function masthead() {
   paint();
   window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && drawer.classList.contains('show')) closeDrawer(); });
 })();
+// tio-v37-unique: dense square cover variant
