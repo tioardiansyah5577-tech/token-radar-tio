@@ -717,3 +717,4 @@ function masthead() {
   paint();
   window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && drawer.classList.contains('show')) closeDrawer(); });
 })();
+console.log("TIO-V34: dossier fix + v29 layout (unique branding for @tio)");
