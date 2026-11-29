@@ -663,13 +663,13 @@ export function farmPlan(proto: ProtoInput, ageDays: number | null, v: FarmVerdi
   const days = holdSpan(ageDays);
   const gas = usd >= 300 ? 14 : usd >= 100 ? 7 : 3;
   return [
-    `create a dedicated farm wallet, hold only the ${usd} you plan to commit in it, and keep the seed phrase offline until the very end`,
-    `${engagementMove(proto, usd, chain)}. This costs ${usd} of capital plus roughly ${gas} dollars of gas and about fifteen minutes to set up`,
-    `each week do one fresh qualifying action — a deposit, a borrow, a swap, a vote or a claim — so the activity lands in several checkpoints`,
-    `hold for at least ${days} days; multi-checkpoint history is what keeps the position out of the sybil filters`,
-    `target ${v.horizon_weeks} weeks of history before the likely launch window, and size the position at ${usd} so a full loss stays boring`,
-    `before withdrawing, check the protocol's own rewards page and claim only through the link it publishes; never pay a fee to claim`,
-    `log every wallet, date and hash in a plain spreadsheet so the position can be repeated or unwound without guesswork`,
+    `[5 min · $0] create a dedicated farm wallet, hold only the ${usd} you plan to commit in it, and keep the seed phrase offline until the very end`,
+    `[15 min · ${usd} capital + ~${gas} gas] ${engagementMove(proto, usd, chain)} — the only step that spends money, and it is the deposit itself`,
+    `[10 min a week · ~${gas} gas an action] do one fresh qualifying action each week — a deposit, a borrow, a swap, a vote or a claim — so the activity lands in several checkpoints`,
+    `[hold ${days} days · $0 to hold] do nothing but leave the position alone; multi-checkpoint history is what keeps it out of the sybil filters`,
+    `[${v.horizon_weeks} weeks · ${usd} at risk] stay in through the likely launch window with the position sized so a full loss stays boring`,
+    `[5 min · $0 fees] before withdrawing, check the protocol's own rewards page and claim only through the link it publishes; never pay a fee to claim`,
+    `[2 min an action · $0] log every wallet, date and hash in a plain spreadsheet so the position can be repeated or unwound without guesswork`,
   ].map(clipStep);
 }
 
@@ -1197,6 +1197,21 @@ export function boardFault(board: BoardLine[], doc: SnapshotDoc): string | null 
 }
 
 export function dataPayload(doc: RadarDoc): string {
+  return `window.RADAR=${JSON.stringify(slimDoc(doc))};\n`;
+}
+
+/**
+ * The board as plain JSON for a reader of the source: the same numbers the page
+ * renders, one row per line, without the prose fields that only the page shows.
+ * `dataPayload` and this share `slimDoc`, so the two files cannot drift.
+ */
+export function dataJson(doc: RadarDoc): string {
+  const rows = slimDoc(doc).rows as unknown as Array<Record<string, unknown>>;
+  const body = rows.map((row) => `  ${JSON.stringify(row)}`).join(',\n');
+  return `{\n  "rows": [\n${body}\n  ]\n}`;
+}
+
+function slimDoc(doc: RadarDoc): RadarDoc {
   const r = doc.rows.map((row) => ({
     rank: row.rank,
     slug: row.slug,
@@ -1224,6 +1239,5 @@ export function dataPayload(doc: RadarDoc): string {
     farm_steps: row.farm_steps,
     verdict: row.verdict,
   }));
-  const slim: RadarDoc = { ...doc, rows: r as unknown as BoardLine[] };
-  return `window.RADAR=${JSON.stringify(slim)};\n`;
+  return { ...doc, rows: r as unknown as BoardLine[] };
 }

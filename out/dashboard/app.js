@@ -694,7 +694,6 @@ function masthead() {
     stage.appendChild(kpis());
     stage.appendChild(funnel());
     if (view.pane === 'pre') {
-      stage.appendChild(coverage());
       stage.appendChild(controls());
       const grid = make('section', { class: 'split' });
       grid.appendChild(make('div', { class: 'col-main' }, [
@@ -702,12 +701,13 @@ function masthead() {
       ]));
       grid.appendChild(evidenceRail());
       stage.appendChild(grid);
+      stage.appendChild(coverage());
       stage.appendChild(basket());
       stage.appendChild(method());
     } else {
-      stage.appendChild(coverage());
       stage.appendChild(controls());
       stage.appendChild(liveTable());
+      stage.appendChild(coverage());
     }
     stage.appendChild(drawer);
     if (view.openSlug) openDrawer(view.openSlug);
@@ -717,4 +717,4 @@ function masthead() {
   paint();
   window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && drawer.classList.contains('show')) closeDrawer(); });
 })();
-console.log("TIO-V34: dossier fix + v29 layout (unique branding for @tio)");
+// tio-v37-unique: dense square cover variant

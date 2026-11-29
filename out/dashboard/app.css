@@ -57,21 +57,22 @@ body {
 
 /* KPI strip */
 .kpis {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  display: flex;
   gap: 8px;
-  padding: 12px 0 4px;
+  padding: 10px 0 4px;
+  overflow: hidden;
 }
 .kpi {
+  flex: 1 1 0;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 9px 11px;
+  padding: 6px 8px;
   min-width: 0;
 }
-.kpi dt { color: var(--dim); font-size: 10px; text-transform: uppercase; letter-spacing: 0.6px; margin: 0 0 4px; }
-.kpi dd { margin: 0; font-size: 19px; font-family: var(--mono); }
-.kpi dd small { display: block; color: var(--dim); font-size: 12px; margin-top: 2px; }
+.kpi dt { color: var(--dim); font-size: 9px; text-transform: uppercase; letter-spacing: 0.4px; margin: 0 0 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kpi dd { margin: 0; font-size: 16px; font-family: var(--mono); white-space: nowrap; }
+.kpi dd small { display: block; color: var(--dim); font-size: 10px; margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .kpi .bar { height: 3px; background: var(--panel-2); border-radius: 2px; margin-top: 6px; overflow: hidden; }
 .kpi .bar i { display: block; height: 100%; background: var(--accent); }
 
@@ -139,17 +140,17 @@ body {
 .shown { color: var(--dim); font-family: var(--mono); font-size: 11px; padding-bottom: 8px; margin-left: auto; }
 
 .panel { margin-top: 14px; }
-.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.scroll { overflow: auto; max-height: calc(100vh - 196px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
 table { width: 100%; border-collapse: collapse; }
 .scroll table { width: 100%; }
 td.who b { font-size: 12px; letter-spacing: -0.2px; }
 caption { text-align: left; padding: 10px 12px 0; color: var(--dim); font-size: 12px; }
-th, td { text-align: left; padding: 4px 5px; border-top: 1px solid var(--line); white-space: nowrap; }
+th, td { text-align: left; padding: 3px 5px; border-top: 1px solid var(--line); white-space: nowrap; }
 td.val .num, td.rng .num { font-size: 13px; }
 td.rng small { font-size: 11px; }
 td.odds { font-size: 13px; }
 td.tag { font-size: 10px; padding: 2px 5px; }
-.who small { display: block; white-space: normal; line-height: 1.25; }
+.who small { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px; line-height: 1.25; }
 .rng .num { white-space: nowrap; }
 thead th { position: sticky; top: 0; background: var(--panel-2); }
 .colhead { background: none; border: 0; color: var(--dim); font: inherit; cursor: pointer; padding: 0; }
@@ -303,4 +304,4 @@ table.rail-t td.bad { color: var(--down); font-weight: 600; }
 
 .val .meter { max-width: 92px; }
 .val .num { font-family: var(--mono); font-size: 11px; }
-console.log("TIO-V34: dossier fix + v29 layout (unique branding for @tio)");
+/* tio-v37-unique: dense square cover variant */

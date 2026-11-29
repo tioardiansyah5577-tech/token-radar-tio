@@ -1,0 +1,804 @@
+{
+ "rows": [
+  {
+   "rank": 1,
+   "slug": "steakhouse-financial",
+   "name": "Steakhouse Financial",
+   "category": "Risk Curators",
+   "tvl_usd": 2753981495,
+   "implied_value_usd": 518480126,
+   "token_odds": 0.43662,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 300,
+    "horizon_weeks": 12,
+    "drop_share_pct": 68.8,
+    "est_value_usd": 233792,
+    "net_usd": 233478,
+    "hours": 17,
+    "note": "$518.5M implied × 69% modelled drop share × 44% token odds, less 300 deposit and 14 gas"
+   }
+  },
+  {
+   "rank": 2,
+   "slug": "veda",
+   "name": "Veda",
+   "category": "Onchain Capital Allocator",
+   "tvl_usd": 1563415482,
+   "implied_value_usd": 470380284,
+   "token_odds": 0.57597,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 300,
+    "horizon_weeks": 12,
+    "drop_share_pct": 39.1,
+    "est_value_usd": 158837,
+    "net_usd": 158523,
+    "hours": 17,
+    "note": "$470.4M implied × 39% modelled drop share × 58% token odds, less 300 deposit and 14 gas"
+   }
+  },
+  {
+   "rank": 3,
+   "slug": "sentora-curator",
+   "name": "Sentora Curator",
+   "category": "Risk Curators",
+   "tvl_usd": 2757585593,
+   "implied_value_usd": 468595994,
+   "token_odds": 0.32521,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 300,
+    "horizon_weeks": 12,
+    "drop_share_pct": 68.9,
+    "est_value_usd": 157586,
+    "net_usd": 157272,
+    "hours": 17,
+    "note": "$468.6M implied × 69% modelled drop share × 33% token odds, less 300 deposit and 14 gas"
+   }
+  },
+  {
+   "rank": 4,
+   "slug": "gauntlet",
+   "name": "Gauntlet",
+   "category": "Risk Curators",
+   "tvl_usd": 1577685462,
+   "implied_value_usd": 307623264,
+   "token_odds": 0.39003,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 300,
+    "horizon_weeks": 12,
+    "drop_share_pct": 39.4,
+    "est_value_usd": 70986,
+    "net_usd": 70672,
+    "hours": 17,
+    "note": "$307.6M implied × 39% modelled drop share × 39% token odds, less 300 deposit and 14 gas"
+   }
+  },
+  {
+   "rank": 5,
+   "slug": "upshift",
+   "name": "Upshift",
+   "category": "Onchain Capital Allocator",
+   "tvl_usd": 499083733,
+   "implied_value_usd": 167674918,
+   "token_odds": 0.46439,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 17520,
+    "net_usd": 17393,
+    "hours": 14,
+    "note": "$167.7M implied × 15% modelled drop share × 46% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 6,
+   "slug": "usdd",
+   "name": "USDD",
+   "category": "CDP",
+   "tvl_usd": 1055793606,
+   "implied_value_usd": 134633313,
+   "token_odds": 0.56271,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 300,
+    "horizon_weeks": 12,
+    "drop_share_pct": 26.4,
+    "est_value_usd": 29995,
+    "net_usd": 29681,
+    "hours": 17,
+    "note": "$134.6M implied × 26% modelled drop share × 56% token odds, less 300 deposit and 14 gas"
+   }
+  },
+  {
+   "rank": 7,
+   "slug": "nonce-capital",
+   "name": "Nonce Capital",
+   "category": "Risk Curators",
+   "tvl_usd": 513783671,
+   "implied_value_usd": 72316162,
+   "token_odds": 0.13947,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 2269,
+    "net_usd": 2142,
+    "hours": 14,
+    "note": "$72.3M implied × 15% modelled drop share × 14% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 8,
+   "slug": "hive-protocol",
+   "name": "Hive Protocol",
+   "category": "Chain",
+   "tvl_usd": 198776765,
+   "implied_value_usd": 65804242,
+   "token_odds": 0.59805,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 8855,
+    "net_usd": 8728,
+    "hours": 11,
+    "note": "$65.8M implied × 15% modelled drop share × 60% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 9,
+   "slug": "mellow-core",
+   "name": "Mellow Core",
+   "category": "Onchain Capital Allocator",
+   "tvl_usd": 232572763,
+   "implied_value_usd": 64598066,
+   "token_odds": 0.38032,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 5528,
+    "net_usd": 5401,
+    "hours": 14,
+    "note": "$64.6M implied × 15% modelled drop share × 38% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 10,
+   "slug": "lagoon",
+   "name": "Lagoon",
+   "category": "Onchain Capital Allocator",
+   "tvl_usd": 151263522,
+   "implied_value_usd": 54068161,
+   "token_odds": 0.57085,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 6945,
+    "net_usd": 6818,
+    "hours": 11,
+    "note": "$54.1M implied × 15% modelled drop share × 57% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 11,
+   "slug": "aera-v3",
+   "name": "Aera V3",
+   "category": "Onchain Capital Allocator",
+   "tvl_usd": 164751329,
+   "implied_value_usd": 52901953,
+   "token_odds": 0.41968,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 4995,
+    "net_usd": 4868,
+    "hours": 11,
+    "note": "$52.9M implied × 15% modelled drop share × 42% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 12,
+   "slug": "rockawayx",
+   "name": "RockawayX",
+   "category": "Risk Curators",
+   "tvl_usd": 292506628,
+   "implied_value_usd": 52522382,
+   "token_odds": 0.28254,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 3339,
+    "net_usd": 3212,
+    "hours": 14,
+    "note": "$52.5M implied × 15% modelled drop share × 28% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 13,
+   "slug": "hyperithm",
+   "name": "Hyperithm",
+   "category": "Risk Curators",
+   "tvl_usd": 221638535,
+   "implied_value_usd": 48722568,
+   "token_odds": 0.39726,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 4355,
+    "net_usd": 4228,
+    "hours": 14,
+    "note": "$48.7M implied × 15% modelled drop share × 40% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 14,
+   "slug": "onre",
+   "name": "OnRe",
+   "category": "RWA",
+   "tvl_usd": 308882355,
+   "implied_value_usd": 48493367,
+   "token_odds": 0.50242,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 5482,
+    "net_usd": 5355,
+    "hours": 14,
+    "note": "$48.5M implied × 15% modelled drop share × 50% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 15,
+   "slug": "opentrade",
+   "name": "OpenTrade",
+   "category": "RWA",
+   "tvl_usd": 241501527,
+   "implied_value_usd": 48289540,
+   "token_odds": 0.57566,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 6255,
+    "net_usd": 6128,
+    "hours": 14,
+    "note": "$48.3M implied × 15% modelled drop share × 58% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 16,
+   "slug": "k3-capital",
+   "name": "K3 Capital",
+   "category": "Risk Curators",
+   "tvl_usd": 207711162,
+   "implied_value_usd": 45837681,
+   "token_odds": 0.42126,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 4345,
+    "net_usd": 4218,
+    "hours": 14,
+    "note": "$45.8M implied × 15% modelled drop share × 42% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 17,
+   "slug": "plume-vaults",
+   "name": "Plume Vaults",
+   "category": "RWA",
+   "tvl_usd": 211537977,
+   "implied_value_usd": 45780378,
+   "token_odds": 0.6033,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 6214,
+    "net_usd": 6087,
+    "hours": 14,
+    "note": "$45.8M implied × 15% modelled drop share × 60% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 18,
+   "slug": "symbiotic",
+   "name": "Symbiotic",
+   "category": "Collateral Markets",
+   "tvl_usd": 253923299,
+   "implied_value_usd": 38326906,
+   "token_odds": 0.65778,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 5672,
+    "net_usd": 5545,
+    "hours": 14,
+    "note": "$38.3M implied × 15% modelled drop share × 66% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 19,
+   "slug": "bitfi-basis",
+   "name": "BitFi Basis",
+   "category": "Basis Trading",
+   "tvl_usd": 214934379,
+   "implied_value_usd": 38078025,
+   "token_odds": 0.7066,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 6054,
+    "net_usd": 5927,
+    "hours": 14,
+    "note": "$38.1M implied × 15% modelled drop share × 71% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 20,
+   "slug": "clearstar",
+   "name": "Clearstar",
+   "category": "Risk Curators",
+   "tvl_usd": 161773491,
+   "implied_value_usd": 36232993,
+   "token_odds": 0.43733,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 3565,
+    "net_usd": 3438,
+    "hours": 11,
+    "note": "$36.2M implied × 15% modelled drop share × 44% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 21,
+   "slug": "defi-saver-asset-management",
+   "name": "Defi Saver Asset Management",
+   "category": "CDP Manager",
+   "tvl_usd": 276366296,
+   "implied_value_usd": 34875527,
+   "token_odds": 0.68981,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 5413,
+    "net_usd": 5286,
+    "hours": 14,
+    "note": "$34.9M implied × 15% modelled drop share × 69% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 22,
+   "slug": "polymarket-international",
+   "name": "Polymarket International",
+   "category": "Prediction Market",
+   "tvl_usd": 320193439,
+   "implied_value_usd": 32706284,
+   "token_odds": 0.68531,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 5043,
+    "net_usd": 4916,
+    "hours": 14,
+    "note": "$32.7M implied × 15% modelled drop share × 69% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 23,
+   "slug": "avant-avusd",
+   "name": "Avant avUSD",
+   "category": "Onchain Capital Allocator",
+   "tvl_usd": 94636180,
+   "implied_value_usd": 28943947,
+   "token_odds": 0.46286,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 50,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 3014,
+    "net_usd": 2961,
+    "hours": 11,
+    "note": "$28.9M implied × 15% modelled drop share × 46% token odds, less 50 deposit and 3 gas"
+   }
+  },
+  {
+   "rank": 24,
+   "slug": "r25",
+   "name": "R25",
+   "category": "RWA",
+   "tvl_usd": 198206607,
+   "implied_value_usd": 27526430,
+   "token_odds": 0.37317,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 2311,
+    "net_usd": 2184,
+    "hours": 11,
+    "note": "$27.5M implied × 15% modelled drop share × 37% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 25,
+   "slug": "cian-yield-layer",
+   "name": "CIAN Yield Layer",
+   "category": "Yield Aggregator",
+   "tvl_usd": 280281384,
+   "implied_value_usd": 27520400,
+   "token_odds": 0.58368,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 3614,
+    "net_usd": 3487,
+    "hours": 14,
+    "note": "$27.5M implied × 15% modelled drop share × 58% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 26,
+   "slug": "ipor-fusion",
+   "name": "IPOR Fusion",
+   "category": "Onchain Capital Allocator",
+   "tvl_usd": 68250116,
+   "implied_value_usd": 26859062,
+   "token_odds": 0.57793,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 50,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 3493,
+    "net_usd": 3440,
+    "hours": 11,
+    "note": "$26.9M implied × 15% modelled drop share × 58% token odds, less 50 deposit and 3 gas"
+   }
+  },
+  {
+   "rank": 27,
+   "slug": "b14g",
+   "name": "b14g",
+   "category": "Restaking",
+   "tvl_usd": 173941404,
+   "implied_value_usd": 26703475,
+   "token_odds": 0.73269,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 4402,
+    "net_usd": 4275,
+    "hours": 11,
+    "note": "$26.7M implied × 15% modelled drop share × 73% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 28,
+   "slug": "galaxy-curation",
+   "name": "Galaxy Curation",
+   "category": "Risk Curators",
+   "tvl_usd": 129994276,
+   "implied_value_usd": 22420211,
+   "token_odds": 0.15089,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 761,
+    "net_usd": 634,
+    "hours": 11,
+    "note": "$22.4M implied × 15% modelled drop share × 15% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 29,
+   "slug": "figure-markets-prime",
+   "name": "Figure Markets Prime",
+   "category": "Lending",
+   "tvl_usd": 190506995,
+   "implied_value_usd": 22397333,
+   "token_odds": 0.5443,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 2743,
+    "net_usd": 2616,
+    "hours": 11,
+    "note": "$22.4M implied × 15% modelled drop share × 54% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 30,
+   "slug": "noble",
+   "name": "Noble",
+   "category": "Chain",
+   "tvl_usd": 83040073,
+   "implied_value_usd": 22315501,
+   "token_odds": 0.50183,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 50,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 2520,
+    "net_usd": 2467,
+    "hours": 11,
+    "note": "$22.3M implied × 15% modelled drop share × 50% token odds, less 50 deposit and 3 gas"
+   }
+  },
+  {
+   "rank": 31,
+   "slug": "bittensor-dtao",
+   "name": "Bittensor dTAO",
+   "category": "Dexs",
+   "tvl_usd": 376026255,
+   "implied_value_usd": 22065045,
+   "token_odds": 0.4481,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 2225,
+    "net_usd": 2098,
+    "hours": 14,
+    "note": "$22.1M implied × 15% modelled drop share × 45% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 32,
+   "slug": "rocketswap-anubis-v2",
+   "name": "RocketSwap Anubis V2",
+   "category": "Dexs",
+   "tvl_usd": 350253227,
+   "implied_value_usd": 21887096,
+   "token_odds": 0.49928,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 2459,
+    "net_usd": 2332,
+    "hours": 14,
+    "note": "$21.9M implied × 15% modelled drop share × 50% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 33,
+   "slug": "lofty",
+   "name": "Lofty",
+   "category": "RWA",
+   "tvl_usd": 101135900,
+   "implied_value_usd": 20903143,
+   "token_odds": 0.64371,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 3027,
+    "net_usd": 2900,
+    "hours": 11,
+    "note": "$20.9M implied × 15% modelled drop share × 64% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 34,
+   "slug": "solv-strategies",
+   "name": "Solv Strategies",
+   "category": "Onchain Capital Allocator",
+   "tvl_usd": 56603770,
+   "implied_value_usd": 19969572,
+   "token_odds": 0.41919,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 50,
+    "horizon_weeks": 6,
+    "drop_share_pct": 15,
+    "est_value_usd": 1883,
+    "net_usd": 1830,
+    "hours": 8,
+    "note": "$20.0M implied × 15% modelled drop share × 42% token odds, less 50 deposit and 3 gas"
+   }
+  },
+  {
+   "rank": 35,
+   "slug": "theo-network-thusd",
+   "name": "Theo Network thUSD",
+   "category": "RWA",
+   "tvl_usd": 138588449,
+   "implied_value_usd": 18390101,
+   "token_odds": 0.23135,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 957,
+    "net_usd": 830,
+    "hours": 11,
+    "note": "$18.4M implied × 15% modelled drop share × 23% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 36,
+   "slug": "ember",
+   "name": "Ember",
+   "category": "RWA",
+   "tvl_usd": 90012351,
+   "implied_value_usd": 17201867,
+   "token_odds": 0.53306,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 50,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 2063,
+    "net_usd": 2010,
+    "hours": 11,
+    "note": "$17.2M implied × 15% modelled drop share × 53% token odds, less 50 deposit and 3 gas"
+   }
+  },
+  {
+   "rank": 37,
+   "slug": "armitage-by-wintermute",
+   "name": "Armitage by Wintermute",
+   "category": "Risk Curators",
+   "tvl_usd": 103480212,
+   "implied_value_usd": 17155106,
+   "token_odds": 0.1629,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 629,
+    "net_usd": 502,
+    "hours": 11,
+    "note": "$17.2M implied × 15% modelled drop share × 16% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 38,
+   "slug": "aera-v2",
+   "name": "Aera V2",
+   "category": "Onchain Capital Allocator",
+   "tvl_usd": 40478203,
+   "implied_value_usd": 16837003,
+   "token_odds": 0.51128,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 50,
+    "horizon_weeks": 6,
+    "drop_share_pct": 15,
+    "est_value_usd": 1937,
+    "net_usd": 1884,
+    "hours": 8,
+    "note": "$16.8M implied × 15% modelled drop share × 51% token odds, less 50 deposit and 3 gas"
+   }
+  },
+  {
+   "rank": 39,
+   "slug": "lightning-network",
+   "name": "Lightning Network",
+   "category": "Payments",
+   "tvl_usd": 217862346,
+   "implied_value_usd": 16596402,
+   "token_odds": 0.60656,
+   "on_watch": true,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 120,
+    "horizon_weeks": 10,
+    "drop_share_pct": 15,
+    "est_value_usd": 2265,
+    "net_usd": 2138,
+    "hours": 14,
+    "note": "$16.6M implied × 15% modelled drop share × 61% token odds, less 120 deposit and 7 gas"
+   }
+  },
+  {
+   "rank": 40,
+   "slug": "circle-gateway",
+   "name": "Circle Gateway",
+   "category": "Cross Chain Bridge",
+   "tvl_usd": 65310531,
+   "implied_value_usd": 16331838,
+   "token_odds": 0.35668,
+   "on_watch": false,
+   "verdict": {
+    "verdict": "keep",
+    "deposit_usd": 50,
+    "horizon_weeks": 8,
+    "drop_share_pct": 15,
+    "est_value_usd": 1311,
+    "net_usd": 1258,
+    "hours": 11,
+    "note": "$16.3M implied × 15% modelled drop share × 36% token odds, less 50 deposit and 3 gas"
+   }
+  }
+ ]
+}

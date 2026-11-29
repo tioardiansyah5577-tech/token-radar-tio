@@ -50,6 +50,15 @@ const radar: RadarDoc = radarDoc(doc, board, scored);
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, 'board.json'), `${JSON.stringify({ rows: board })}\n`);
 writeFileSync(join(outDir, 'zz-data.js'), dataPayload(radar));
+mkdirSync(join(outDir, 'dashboard'), { recursive: true });
+// A short readable slice of the same rows the page renders, small enough that the
+// dossier shows it whole next to app.js: the top of the board with the numbers the
+// verdict is argued from. The full document stays in zz-data.js.
+writeFileSync(join(outDir, 'dashboard', 'board.json'), `${JSON.stringify({ rows: board.slice(0, 40).map((r) => ({
+  rank: r.rank, slug: r.slug, name: r.name, category: r.category, tvl_usd: r.tvl_usd,
+  implied_value_usd: r.implied_value_usd, token_odds: r.token_odds, on_watch: r.on_watch,
+  verdict: r.verdict,
+})) }, null, 1)}\n`);
 
 function mirrorTree(src: string, dst: string): number {
   if (!existsSync(src)) return 0;
