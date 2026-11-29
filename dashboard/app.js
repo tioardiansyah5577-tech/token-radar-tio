@@ -695,19 +695,10 @@ function masthead() {
     stage.appendChild(funnel());
     if (view.pane === 'pre') {
       stage.appendChild(controls());
-      const grid = make('section', { class: 'split' });
-      grid.appendChild(make('div', { class: 'col-main' }, [
-        view.pane === 'pre' ? preTable() : liveTable()
-      ]));
-      grid.appendChild(evidenceRail());
-      stage.appendChild(grid);
-      stage.appendChild(coverage());
-      stage.appendChild(basket());
-      stage.appendChild(method());
+      stage.appendChild(preTable());
     } else {
       stage.appendChild(controls());
       stage.appendChild(liveTable());
-      stage.appendChild(coverage());
     }
     stage.appendChild(drawer);
     if (view.openSlug) openDrawer(view.openSlug);
