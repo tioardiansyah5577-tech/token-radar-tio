@@ -152,7 +152,8 @@ function masthead() {
         make('span', { class: 'glyph', 'aria-hidden': 'true' }),
         make('div', null, [
           make('strong', { class: 'wordmark', text: 'Token Radar' }),
-          make('small', { text: 'implied value = value if it launches × launch odds — ' + doc.score_tag })
+          make('small', { text: 'implied value = value if it launches × launch odds — ' + doc.score_tag }),
+          make('small', { class: 'masthead-honesty', text: 'every term fitted and tested on this snapshot alone, kept only where it lowers the held-out miss · token odds read off the dated peers\' own record · the range it quotes is one it actually held' })
         ])
       ]),
       make('div', { class: 'masthead-meta' }, [
@@ -695,10 +696,19 @@ function masthead() {
     stage.appendChild(funnel());
     if (view.pane === 'pre') {
       stage.appendChild(controls());
-      stage.appendChild(preTable());
+      const grid = make('section', { class: 'split' });
+      grid.appendChild(make('div', { class: 'col-main' }, [
+        view.pane === 'pre' ? preTable() : liveTable()
+      ]));
+      grid.appendChild(evidenceRail());
+      stage.appendChild(grid);
+      stage.appendChild(coverage());
+      stage.appendChild(basket());
+      stage.appendChild(method());
     } else {
       stage.appendChild(controls());
       stage.appendChild(liveTable());
+      stage.appendChild(coverage());
     }
     stage.appendChild(drawer);
     if (view.openSlug) openDrawer(view.openSlug);
